@@ -23,3 +23,6 @@ repositories:
   repos/dust-mono:
     url: git@github.com:charlyoleg2/dust-mono.git
     version: main
+  repos/bopa_mono:
+    url: git@github.com:charlyoleg2/bopa_mono.git
+    version: main
