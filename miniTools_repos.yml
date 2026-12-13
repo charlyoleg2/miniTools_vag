@@ -5,8 +5,14 @@ repositories:
     type: git
     url: git@github.com:charlyoleg2/vag.git
     version: main
+  repos/ref_blabla_vag:
+    url: git@github.com:charlyoleg2/ref_blabla_vag.git
+    version: main
   repos/strof_mono:
     url: git@github.com:charlyoleg2/strof_mono.git
+    version: main
+  repos/ref_strofDir:
+    url: git@github.com:charlyoleg2/ref_strofDir.git
     version: main
   repos/miniTools_vag:
     url: git@github.com:charlyoleg2/miniTools_vag.git
